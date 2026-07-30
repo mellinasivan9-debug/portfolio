@@ -1,0 +1,218 @@
+/* ==========================
+   TABLETS (991px and below)
+========================== */
+
+@media (max-width:991px){
+
+    .header{
+        padding:20px 5%;
+        flex-wrap:wrap;
+    }
+
+    section{
+        padding:80px 5%;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:120px;
+    }
+
+    .hero-content h1{
+        font-size:50px;
+    }
+
+    .hero-content h2{
+        font-size:28px;
+    }
+
+    .hero-content p{
+        margin:20px auto;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .hero-image img{
+        width:280px;
+        margin-top:30px;
+    }
+
+    .skills-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .project-container{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* ==========================
+   MOBILE (768px and below)
+========================== */
+
+@media (max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content h2{
+        font-size:24px;
+    }
+
+    .hero-image img{
+        width:220px;
+    }
+
+    .skills-container{
+        grid-template-columns:1fr;
+    }
+
+    .btn,
+    .btn-outline,
+    .resume-btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+/* ==========================
+   SMALL MOBILE (480px)
+========================== */
+
+@media (max-width:480px){
+
+    section{
+        padding:70px 20px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .hero-content h2{
+        font-size:20px;
+    }
+
+    .hero-content h3{
+        font-size:18px;
+    }
+
+    .hero-content p{
+        font-size:15px;
+    }
+
+    section h2{
+        font-size:30px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .social-icons a{
+        font-size:24px;
+        margin-right:12px;
+    }
+
+}
+@media(max-width:768px){
+
+    .skills-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+@media(max-width:768px){
+
+    .project-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+@media(max-width:991px){
+
+    .certificate-container{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .certificate-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+@media(max-width:991px){
+
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+}
+
+
+@media(max-width:768px){
+
+
+    .contact-info{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+}
+@media (max-width:768px){
+
+    .about-container{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .about-info{
+        grid-template-columns:1fr;
+    }
+
+    .about-image img{
+        width:250px;
+        height:250px;
+    }
+
+}
